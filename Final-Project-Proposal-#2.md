@@ -10,9 +10,9 @@ This 2d game will asks player to complete a series interaction such as mouse tou
 In a web browser (better to work on phone if possible)
 
 ## Techniques already know  
-Draw the frame, bunny and dialogue, make codes in classes
-Basic interaction like mouseClicked and mouseTouch
-Button to click and play
+Draw the frame, bunny and dialogue, make codes in classes       
+Basic interaction like mouseClicked and mouseTouch       
+Button to click and play       
 
 ## Techniques need to research and learn
 how to make it work on web browser     
