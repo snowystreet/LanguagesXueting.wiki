@@ -21,8 +21,8 @@ Icons to share the game to Facebook or other platforms
 If increasing the interactive is needed
 
 ## Calendar     
-November 26 Proposal finished
-November 29 The frame and bunny plus part interactive dialogue
-December 6 The interactive and the audio
-December 13 fished version and exhibition
+November 26 Proposal finished       
+November 29 The frame and bunny plus part interactive dialogue       
+December 6 The interactive and the audio       
+December 13 fished version and exhibition       
 
