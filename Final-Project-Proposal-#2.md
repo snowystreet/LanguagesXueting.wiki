@@ -18,7 +18,8 @@ Button to click and play
 how to make it work on web browser     
 sound libraries: 1.how to connect clap sound and jump 2. background music     
 Icons to share the game to Facebook or other platforms
-If increasing the interactive is needed
+If increasing the interactive is needed       
+How to find suitable reference
 
 ## Calendar     
 November 26 Proposal finished       
