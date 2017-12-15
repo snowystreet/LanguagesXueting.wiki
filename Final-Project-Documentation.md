@@ -2,7 +2,7 @@
 The purpose of making this theme is letting people enjoy the game and share with others about the Mid-Autumn Festival related game. The Mid-Autumn Festival is a traditional festival in several Asian countries, people will celebrate with families and having mooncake. In legends, The Jade Rabbit lives on the Moon Palace and pounds immortal medicine for those living in the heaven. The bunny in this game works as a courier to deliver mooncakes and will give the blessing in the end of the game.
 
 ## How to use it
-Click the button and flickering circles in the game.
+Touch the flickering circles in the game.
 
 ## Image documentation
 ### Code
