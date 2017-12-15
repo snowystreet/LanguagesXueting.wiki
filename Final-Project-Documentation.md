@@ -6,7 +6,10 @@ Click the button and flickering circles in the game.
 
 ## Image documentation
 ### Code
+full screen version
 https://github.com/snowystreet/LanguagesXueting/tree/master/sketch_final
+final version
+https://github.com/snowystreet/LanguagesXueting/tree/master/Finalproject_Xueting
 
 ### Screenshot
 https://raw.githubusercontent.com/snowystreet/LanguagesXueting/master/sketch_final/Screen%20Shot%202017-12-13%20at%209.56.17%20PM.png
