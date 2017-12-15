@@ -1,0 +1,7 @@
+When walk into the space, curving pieces that created by Danil Canogar are shining either on the wall or suspending, and the color reflection in the environment conveys calm and ideal peace.
+
+Base on the introduction of Echo, the artist displays the abstract phenomenon in response to the real-world climate problem by using colorful LED tiles. Each small LED light makes up of several colors. For example, the Gust which consisting of red, blue and green in each LED light, changes gradually from one color to another that imply the speed and direction of the wind in the city. The shapes illustrate the nature. Basin is the basin, mimicing the aesthetic qualities of a pond color and frequency of the surface waves. The green and blue color lighten the space, which suggests the losing of time.
+
+Unlike that two works mentioned above, some choose to expose the back of the work that cables to reader. For instance, the screen of Magma face towards the wall because the reflection color will be much more strong and to state the volcanoes. Also, the Ember strengthen the real-time active fires around the world by radiating the wall.
+
+This whole space remind me of invisible cities, which is a stories that I translated into illustration before. Although the artist express the idea perfectly, as an audience I still need to read the context in order to get the main purpose. If the sound can be add into the space, it would be helpful for people to understand the context instead of thinking just of something about color transition.
