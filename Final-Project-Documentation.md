@@ -7,7 +7,7 @@ Click the button and flickering circles in the game.
 ## Image documentation
 ### Code
 full screen version
-https://github.com/snowystreet/LanguagesXueting/tree/master/sketch_final
+https://github.com/snowystreet/LanguagesXueting/tree/master/sketch_final             
 final version
 https://github.com/snowystreet/LanguagesXueting/tree/master/Finalproject_Xueting
 
